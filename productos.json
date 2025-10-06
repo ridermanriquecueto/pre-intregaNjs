@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "title": "Remera Clásica Blanca",
+    "price": 250,
+    "category": "remeras",
+    "description": "Remera básica de algodón, cómoda y versátil para uso diario."
+  },
+  {
+    "id": 2,
+    "title": "Chomba Polo Azul Marino",
+    "price": 350,
+    "category": "chombas",
+    "description": "Chomba estilo polo de manga corta, ideal para ocasiones casuales."
+  },
+  {
+    "id": 3,
+    "title": "Joggins Deportivo Gris",
+    "price": 480,
+    "category": "joggins",
+    "description": "Pantalón joggin con puños y cordón ajustable, cómodo para entrenamiento o descanso."
+  },
+  {
+    "id": 4,
+    "title": "Campera Rompeviento Negra",
+    "price": 600,
+    "category": "camperas",
+    "description": "Campera liviana con cierre frontal y capucha desmontable. Ideal para media estación."
+  },
+  {
+    "id": 5,
+    "title": "Boxer de Algodón Pack x3",
+    "price": 420,
+    "category": "boxers",
+    "description": "Pack de 3 boxers de algodón, cómodos y transpirables."
+  },
+  {
+    "id": 6,
+    "title": "Musculosa Deportiva DryFit",
+    "price": 270,
+    "category": "musculosas",
+    "description": "Musculosa de entrenamiento con tela DryFit que absorbe el sudor."
+  },
+  {
+    "id": 7,
+    "title": "Chaleco Puff Sin Mangas",
+    "price": 700,
+    "category": "chalecos",
+    "description": "Chaleco acolchado sin mangas, ligero y cálido."
+  },
+  {
+    "id": 8,
+    "title": "Pechera de Entrenamiento Roja",
+    "price": 190,
+    "category": "pecheras",
+    "description": "Pechera deportiva para entrenamiento y ejercicios al aire libre."
+  },
+  {
+    "id": 9,
+    "title": "Saco de Punto Fino Beige",
+    "price": 820,
+    "category": "sacos",
+    "description": "Saco de punto fino, elegante y cálido para uso casual o formal."
+  },
+  {
+    "id": 10,
+    "title": "Polover de Lana Clásico",
+    "price": 750,
+    "category": "polovers",
+    "description": "Polover de lana, estilo clásico, ideal para el invierno."
+  },
+  {
+    "id": 11,
+    "title": "Buzo Deportivo",
+    "price": 550,
+    "category": "buzos",
+    "description": "Buzo cómodo y abrigado, perfecto para entrenamientos o uso diario."
+  }
+]

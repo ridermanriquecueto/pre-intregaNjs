@@ -1,0 +1,16 @@
+{
+  "name": "tienda-node",
+  "version": "1.0.0",
+  "description": "Proyecto de gestión de productos en Node.js",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Rider",
+  "license": "ISC",
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
